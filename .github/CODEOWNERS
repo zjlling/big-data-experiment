@@ -1,0 +1,3 @@
+# CODEOWNERS: main 分支所有变更须经 @xingchenyd 审批，防止覆盖当当/淘宝/唯品会既有爬虫。
+# 协作者 @rosefinch55 可新增分支与文件（如闲鱼爬虫），通过 PR 合入前由所有者复核。
+* @xingchenyd
