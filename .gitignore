@@ -1,0 +1,27 @@
+# 采集产物与登录凭证绝不入库
+*.csv
+*.jsonl
+*_stats.json
+
+# 登录态 / Cookie / 密钥
+login_state.json
+login_live_state.json
+*storage_state*.json
+*_state.json
+.env
+
+# 浏览器 Profile
+.browser_profile/
+__pycache__/
+*.pyc
+.venv/
+
+# 额外防止任意命名形式的 cookie/storage_state 文件入库
+state*.json
+*cookie*.json
+storage_state.json
+*.har
+*_verify_report.json
+meta_cache/
+vip_login_state.json
+taobao_login_state.json
